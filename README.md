@@ -1,4 +1,4 @@
-# IMPORTANTE LEER
+
 
 Firma: @angylabs @bitcoinalexis https://x.com/AngyLabs
 
