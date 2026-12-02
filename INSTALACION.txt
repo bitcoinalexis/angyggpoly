@@ -22,6 +22,16 @@ Lo que tendrás que hacer en un futuro es ir actualizando el SDK si Polymarket l
 
 ---
 
+## Resultados
+
+![Resultado 1](imagenes/resultado-1.png)
+
+![Resultado 2](imagenes/resultado-2.png)
+
+![Resultado 3](imagenes/resultado-3.png)
+
+---
+
 # PolyBot - Guía de instalación completa
 
 Bot que monitorea en tiempo real los mercados "Bitcoin Up or Down" de 15 minutos en Polymarket,
