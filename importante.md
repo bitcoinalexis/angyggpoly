@@ -1,3 +1,5 @@
+1° Deberas crear tu cuenta de polymarket si eres nuevo y habilitar al iniciar sesión en polymarket los permisos para empezar a operar. 
+
 Importante en el archivo:
 AngyggpolyGIthub\polybot\config.py
 
