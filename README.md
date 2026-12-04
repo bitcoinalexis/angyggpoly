@@ -20,6 +20,8 @@ Lo que tendrás que hacer en un futuro es ir actualizando el SDK si Polymarket l
 
 1, Diciembre, 2025, 23:39 PM Alexis Aguirre Te quiere
 
+Si deseas hacer una pequeña donación para seguir apoyando el proyecto 
+bc1qx7nwzs4q8uvmrckqqzj4tevpjhala9mjlgxvhz
 ---
 
 ## Resultados
@@ -42,6 +44,23 @@ cumplen las condiciones de señal, ejecuta órdenes de mercado (FAK) en el CLOB 
 > `TRADING_ENABLED=false` (modo solo señales) y con montos pequeños.
 
 ---
+
+## ACTUALIZACIÓN 04-DICIEMBRE-2026
+Usuarios reportan la siguiente falla: firma FOK
+¿Por qué falla?
+
+Tu bot está usando órdenes FOK (Fill-Or-Kill) que exigen ejecución instantánea y completa. Si no hay vendedores dispuestos a vender exactamente a ese precio en este momento, la orden se cancela.
+
+En este mercado específico:
+
+"No" tiene 98.4% de probabilidad → casi certeza
+El precio es $0.9840 → muy cerca de $1.00
+Ganancia potencial: solo $0.08 por cada $5 (1.6%)
+Hay poca liquidez en ese lado porque casi nadie quiere vender algo casi seguro
+Soluciones
+1️⃣ Cambiar el tipo de orden (Recomendado)
+
+Modifica tu código para usar GTC (Good-Till-Cancelled) en lugar de FOK:
 
 ## Índice
 
@@ -412,3 +431,7 @@ Detén el bot con `Ctrl + C`.
 | `[Calc...]` permanente                    | No se obtuvo precio de Bybit o la ronda aún no inicia.                |
 
 Documentación oficial: https://docs.polymarket.com/
+
+
+Si deseas hacer una pequeña donación para seguir apoyando el proyecto 
+bc1qx7nwzs4q8uvmrckqqzj4tevpjhala9mjlgxvhz
